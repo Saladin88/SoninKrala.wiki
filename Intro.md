@@ -1,1 +1,1 @@
-,ll
+Sarakolleh for one, Marakas for others, the Soninke people (or Soninko in plurial) 
